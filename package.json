@@ -1,0 +1,9 @@
+{
+  "name": "little-lemon-receipt-maker",
+  "version": "1.0.0",
+  "main": "script.js",
+  "scripts": {
+    "test": "node script.test.js"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Little Lemon - Receipt Maker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Little Lemon - Receipt Maker</h1>
+    <p>This small project demonstrates JS functions to compute prices with/without tax and guest discounts.</p>
+
+    <section class="controls">
+      <label>
+        <input type="checkbox" id="taxCheckbox" checked />
+        Include 20% tax
+      </label>
+      <label>
+        Number of guests:
+        <input id="guestsInput" type="number" value="2" min="0" max="30" />
+      </label>
+      <div class="buttons">
+        <button id="runBtn">Run Receipt (console)</button>
+        <button id="showBtn">Show Result Here</button>
+      </div>
+    </section>
+
+    <section id="output" class="output">
+      <h2>Result</h2>
+      <pre id="resultPre">Run the receipt to see results here.</pre>
+    </section>
+
+    <footer>
+      <p>Designed as part of the Meta Front-End Dev certificate exercise.</p>
+    </footer>
+  </main>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
